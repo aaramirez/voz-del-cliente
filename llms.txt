@@ -1,0 +1,11 @@
+# La voz del cliente y del usuario
+
+> Cómo una empresa escucha a quien le compra y a quien usa su producto, y lo convierte en decisiones: las fuentes (encuestas, entrevistas, grupos focales, reclamos, redes y reseñas, analítica de uso, ventas y datos operativos), las métricas NPS, CSAT y CES con sus críticas, el mapa de viaje, el blueprint de servicio, el modelo Kano, el QFD y la casa de la calidad, jobs to be done, las personas, la causa raíz de los reclamos, el análisis de texto con IA, cómo se cierra el ciclo, las plataformas del mercado y los datos personales.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/voz-del-cliente/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/voz-del-cliente/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/voz-del-cliente/temario.md)
