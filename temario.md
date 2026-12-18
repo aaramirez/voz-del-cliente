@@ -8,7 +8,7 @@ licencia: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es)
 
 # Tabla de contenido
 
-*Los 14 capítulos con sus secciones, sus laboratorios y sus prácticas. Está en revisión: todavía puede cambiar.*
+*Los 14 capítulos con sus secciones, sus laboratorios y sus prácticas.*
 
 > Versión en Markdown de la página, para leerla con un asistente de IA. Los laboratorios y diagramas interactivos están en https://aaramirez.github.io/voz-del-cliente/temario.html.
 
@@ -204,6 +204,10 @@ El plano que une el viaje del cliente con las personas, los procesos y los siste
 - Arma el blueprint de un pedido: arrastra acciones a la capa que les corresponde y mira cuántos traspasos entre áreas tiene un pedido de Alimentos Ejemplo
 - Dónde se cae el servicio: marca un punto de falla en la trastienda y sigue cómo llega hasta lo que ve el cliente y cuánto tarda en notarlo
 
+**Prácticas**
+
+- Abre un ejemplo público de blueprint de servicio (el de Nielsen Norman Group o una plantilla pública), ubica las cuatro capas y sus líneas y sigue una acción del cliente hacia abajo. Qué observar: cuánto de lo que hace posible el servicio queda bajo la línea de visibilidad y qué paso oculto, si fallara, notaría el cliente antes que la empresa
+
 **La idea clave:** El cliente solo ve el escenario: para arreglar lo que ve hay que mirar la trastienda.
 
 ### 09. El modelo Kano y el QFD: qué valora el cliente y cómo traducirlo a diseño
@@ -244,8 +248,12 @@ Dos maneras de describir a quien se escucha: por el trabajo que quiere resolver 
 
 **Laboratorios**
 
-- Escribe el trabajo: completa «cuando…, quiero…, para…» para un consumidor que compra una sopa envasada y mira qué otros productos compiten por el mismo trabajo
+- Escribe el trabajo: completa «cuando…, quiero…, para…» para un consumidor que compra la Salsa de tomate y mira qué otros productos compiten por el mismo trabajo
 - Fuerzas del cambio: reparte las razones de una cadena para cambiar de proveedor entre lo que empuja, lo que atrae, lo que frena y lo que preocupa y mira cuándo el cambio ocurre
+
+**Prácticas**
+
+- Lee diez reseñas públicas de una salsa de tomate o de unas galletas de avena en una tienda en línea, sin registrarte, y reconstruye el «cuando…, quiero…, para…» de cada una. Qué observar: cuántas dejan ver la situación y la alternativa que usaban antes, y cuántas se quedan en hablar del producto
 
 **La idea clave:** Una persona describe a alguien, un job describe una situación: para decidir qué producto crear, la situación suele decir más que el retrato.
 

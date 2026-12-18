@@ -4,7 +4,7 @@ Cómo una empresa escucha a quien le compra y a quien usa su producto, y lo conv
 
 **Ver en línea:** https://aaramirez.github.io/voz-del-cliente/
 
-Este repositorio solo tiene el sitio generado. El curso está en preparación: la tabla de contenido ya está publicada para revisión.
+Este repositorio solo tiene el sitio generado. Curso completo: 14 capítulos con laboratorios interactivos, diagramas y prácticas.
 
 | # | Capítulo |
 |---|---|

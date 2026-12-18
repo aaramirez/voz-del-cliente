@@ -9,3 +9,29 @@ Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso e
 ## Tabla de contenido
 
 - [Tabla de contenido](https://aaramirez.github.io/voz-del-cliente/temario.md)
+
+## Parte 1 · Quién habla y qué dice
+
+- [01. Cliente, usuario y empleado](https://aaramirez.github.io/voz-del-cliente/01-cliente-usuario-empleado.md)
+- [02. Encuestas](https://aaramirez.github.io/voz-del-cliente/02-encuestas.md)
+- [03. Entrevistas y grupos](https://aaramirez.github.io/voz-del-cliente/03-entrevistas-y-grupos.md)
+- [04. Fuentes sin preguntar](https://aaramirez.github.io/voz-del-cliente/04-fuentes-sin-preguntar.md)
+
+## Parte 2 · Medir lo que dicen
+
+- [05. NPS, CSAT y CES](https://aaramirez.github.io/voz-del-cliente/05-nps-csat-ces.md)
+- [06. Retención y dinero](https://aaramirez.github.io/voz-del-cliente/06-retencion-y-dinero.md)
+
+## Parte 3 · Entender y diseñar
+
+- [07. Mapa de viaje](https://aaramirez.github.io/voz-del-cliente/07-mapa-de-viaje.md)
+- [08. Blueprint de servicio](https://aaramirez.github.io/voz-del-cliente/08-blueprint-de-servicio.md)
+- [09. Kano y QFD](https://aaramirez.github.io/voz-del-cliente/09-kano-y-qfd.md)
+- [10. Jobs y personas](https://aaramirez.github.io/voz-del-cliente/10-jobs-y-personas.md)
+- [11. Causa raíz de reclamos](https://aaramirez.github.io/voz-del-cliente/11-causa-raiz-de-reclamos.md)
+
+## Parte 4 · Texto, IA y acción
+
+- [12. Texto e IA](https://aaramirez.github.io/voz-del-cliente/12-texto-e-ia.md)
+- [13. Cerrar el ciclo](https://aaramirez.github.io/voz-del-cliente/13-cerrar-el-ciclo.md)
+- [14. Plataformas y datos](https://aaramirez.github.io/voz-del-cliente/14-plataformas-y-datos.md)
